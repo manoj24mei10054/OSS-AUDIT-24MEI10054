@@ -15,8 +15,8 @@ Below is the content for your project report. Copy this into a Word document, fo
 
 **Student Name:** [S.Manoj Kumar]  
 **Registration Number:** [24MEI10054]  
-**Slot:** [c11]  
-**Date of Submission:** March 29, 2026
+**Slot:** [C11]  
+**Date of Submission:** March 30, 2026
 
 ---
 
